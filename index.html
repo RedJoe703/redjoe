@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Rahasia Redjoe</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 100px; background: #1a1a1a; color: white; }
+        input { padding: 12px; border-radius: 5px; border: none; margin-bottom: 10px; width: 200px; }
+        button { padding: 12px 25px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 5px; font-weight: bold; }
+        #konten { display: none; margin-top: 30px; background: #2a2a2a; padding: 20px; border-radius: 15px; display: inline-block; }
+        img { max-width: 100%; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <h2>🔐 Masukkan Kode</h2>
+    <input type="text" id="inputKode" placeholder="Ketik redjoe di sini...">
+    <br>
+    <button onclick="cek()">BUKA</button>
+
+    <div id="konten" style="display: none;">
+        <h3>Akses Diterima! 🔓</h3>
+        <img src="https://photos.app.goo.gl/rN1A3cxAM8RDz7Th6" alt="Gambar">
+        <p>Halo Redjoe, ini isinya!</p>
+    </div>
+
+    <script>
+        function cek() {
+            var k = document.getElementById("inputKode").value.toLowerCase().trim();
+            if (k === "redjoe") {
+                document.getElementById("konten").style.display = "block";
+                alert("Berhasil!");
+            } else {
+                alert("Salah kode, coba lagi!");
+            }
+        }
+    </script>
+</body>
+</html>
